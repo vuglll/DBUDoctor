@@ -4,7 +4,7 @@
 cloud: azure
 region: northcentralus
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -251,14 +251,14 @@ vm:
   Standard_L80s_v3: { payg: 6.98, spot: 1.289904, reserved_1y: 4.467237, reserved_3y: 2.931583, savings_plan_1y: 5.143562, savings_plan_3y: 3.529786 }
   Standard_L8as_v3: { payg: 0.624, spot: 0.115315, reserved_1y: 0.399315, reserved_3y: 0.262062, savings_plan_1y: 0.459826, savings_plan_3y: 0.315557 }
   Standard_L8s_v3: { payg: 0.698, spot: 0.12899, reserved_1y: 0.446689, reserved_3y: 0.293151, savings_plan_1y: 0.514356, savings_plan_3y: 0.352979 }
-  Standard_NC16as_T4_v3: { payg: 1.204, spot: 0.358551, reserved_1y: 0.707991, reserved_3y: 0.452702, savings_plan_1y: 0.814145, savings_plan_3y: 0.566362 }
+  Standard_NC16as_T4_v3: { payg: 1.204, spot: 0.39431, reserved_1y: 0.707991, reserved_3y: 0.452702, savings_plan_1y: 0.814145, savings_plan_3y: 0.566362 }
   Standard_NC24ads_A100_v4: { payg: 4.408, spot: 0.814598, reserved_1y: 2.881279, reserved_3y: 1.635654, savings_plan_1y: 3.669219, savings_plan_3y: 2.719295 }
   Standard_NC40ads_H100_v5: { payg: 8.376, spot: 1.547885, reserved_1y: 6.281963, reserved_3y: 4.606811, savings_plan_1y: 6.967994, savings_plan_3y: 5.167154 }
   Standard_NC48ads_A100_v4: { payg: 8.815, spot: 1.629012, reserved_1y: 5.762443, reserved_3y: 3.271309, savings_plan_1y: 7.337606, savings_plan_3y: 5.437974 }
-  Standard_NC4as_T4_v3: { payg: 0.526, spot: 0.156643, reserved_1y: 0.309247, reserved_3y: 0.197793, savings_plan_1y: 0.355681, savings_plan_3y: 0.24743 }
-  Standard_NC64as_T4_v3: { payg: 4.352, spot: 1.296026, reserved_1y: 2.559018, reserved_3y: 1.636339, savings_plan_1y: 2.942822, savings_plan_3y: 2.047181 }
+  Standard_NC4as_T4_v3: { payg: 0.526, spot: 0.172265, reserved_1y: 0.309247, reserved_3y: 0.197793, savings_plan_1y: 0.355681, savings_plan_3y: 0.24743 }
+  Standard_NC64as_T4_v3: { payg: 4.352, spot: 1.42528, reserved_1y: 2.559018, reserved_3y: 1.636339, savings_plan_1y: 2.942822, savings_plan_3y: 2.047181 }
   Standard_NC80adis_H100_v5: { payg: 16.752, spot: 3.09577, reserved_1y: 12.564041, reserved_3y: 9.213584, savings_plan_1y: 13.935989, savings_plan_3y: 10.334309 }
-  Standard_NC8as_T4_v3: { payg: 0.752, spot: 0.223946, reserved_1y: 0.442123, reserved_3y: 0.282763, savings_plan_1y: 0.508502, savings_plan_3y: 0.353741 }
+  Standard_NC8as_T4_v3: { payg: 0.752, spot: 0.24628, reserved_1y: 0.442123, reserved_3y: 0.282763, savings_plan_1y: 0.508502, savings_plan_3y: 0.353741 }
   Standard_NC96ads_A100_v4: { payg: 17.63, spot: 3.258024, reserved_1y: 11.525, reserved_3y: 6.542656, savings_plan_1y: 14.675212, savings_plan_3y: 10.875947 }
   Standard_ND96isr_H100_v5: { payg: 117.984, spot: 21.803443, reserved_1y: 75.509703, reserved_3y: 51.794977 }
   Standard_NV36adms_A10_v5: { payg: 5.424, spot: 1.002355, reserved_1y: 3.471347, reserved_3y: 2.386568, savings_plan_1y: 4.514938, savings_plan_3y: 3.346066 }

@@ -4,7 +4,7 @@
 cloud: azure
 region: southcentralus
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -255,12 +255,12 @@ vm:
   Standard_NC16as_T4_v3: { payg: 1.445, spot: 0.409802, reserved_1y: 0.924658, reserved_3y: 0.549011, savings_plan_1y: 1.091553, savings_plan_3y: 0.798941 }
   Standard_NC24ads_A100_v4: { payg: 4.408, spot: 0.814598, reserved_1y: 2.881279, reserved_3y: 1.635654, savings_plan_1y: 3.669219, savings_plan_3y: 2.719295 }
   Standard_NC24s_v3: { payg: 13.464, spot: 2.488147, savings_plan_1y: 10.120889, savings_plan_3y: 7.798349 }
-  Standard_NC40ads_H100_v5: { payg: 8.38, spot: 1.925724, reserved_1y: 6.285046, reserved_3y: 4.609018, savings_plan_1y: 6.971322, savings_plan_3y: 5.169622 }
+  Standard_NC40ads_H100_v5: { payg: 8.38, spot: 1.733822, reserved_1y: 6.285046, reserved_3y: 4.609018, savings_plan_1y: 6.971322, savings_plan_3y: 5.169622 }
   Standard_NC48ads_A100_v4: { payg: 8.815, spot: 1.629012, reserved_1y: 5.762443, reserved_3y: 3.271309, savings_plan_1y: 7.337606, savings_plan_3y: 5.437974 }
   Standard_NC4as_T4_v3: { payg: 0.631, spot: 0.178952, reserved_1y: 0.403995, reserved_3y: 0.23984, savings_plan_1y: 0.476657, savings_plan_3y: 0.34888 }
   Standard_NC64as_T4_v3: { payg: 5.222, spot: 1.480959, reserved_1y: 3.342352, reserved_3y: 1.984513, savings_plan_1y: 3.944699, savings_plan_3y: 2.887244 }
   Standard_NC6s_v3: { payg: 3.366, spot: 0.622037, savings_plan_1y: 2.530222, savings_plan_3y: 1.949587 }
-  Standard_NC80adis_H100_v5: { payg: 16.76, spot: 3.851448, reserved_1y: 12.569977, reserved_3y: 9.217998, savings_plan_1y: 13.942644, savings_plan_3y: 10.339244 }
+  Standard_NC80adis_H100_v5: { payg: 16.76, spot: 3.467644, reserved_1y: 12.569977, reserved_3y: 9.217998, savings_plan_1y: 13.942644, savings_plan_3y: 10.339244 }
   Standard_NC8as_T4_v3: { payg: 0.902, spot: 0.255807, reserved_1y: 0.577511, reserved_3y: 0.342922, savings_plan_1y: 0.681371, savings_plan_3y: 0.498716 }
   Standard_NC96ads_A100_v4: { payg: 17.63, spot: 3.258024, reserved_1y: 11.525, reserved_3y: 6.542656, savings_plan_1y: 14.675212, savings_plan_3y: 10.875947 }
   Standard_ND96asr_A100_v4: { payg: 32.63, spot: 7.198178, reserved_1y: 22.590068, reserved_3y: 13.052169, savings_plan_1y: 27.138371, savings_plan_3y: 16.34763 }

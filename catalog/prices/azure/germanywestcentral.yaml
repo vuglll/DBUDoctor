@@ -4,7 +4,7 @@
 cloud: azure
 region: germanywestcentral
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -137,8 +137,8 @@ vm:
   Standard_E16ds_v4: { payg: 1.384, spot: 0.255763, reserved_1y: 0.813813, reserved_3y: 0.520396, savings_plan_1y: 0.94804, savings_plan_3y: 0.659061 }
   Standard_E16ds_v5: { payg: 1.384, spot: 0.255763, reserved_1y: 0.816553, reserved_3y: 0.525913, savings_plan_1y: 0.94804, savings_plan_3y: 0.659061 }
   Standard_E16ds_v6: { payg: 1.578, spot: 0.291614, reserved_1y: 0.978425, reserved_3y: 0.615449, savings_plan_1y: 1.07304, savings_plan_3y: 0.74166 }
-  Standard_E16pds_v6: { payg: 1.118, spot: 0.216892, reserved_1y: 0.659817, reserved_3y: 0.425, savings_plan_1y: 0.76024, savings_plan_3y: 0.52546 }
-  Standard_E16ps_v6: { payg: 0.882, spot: 0.171108, reserved_1y: 0.520091, reserved_3y: 0.335008, savings_plan_1y: 0.59976, savings_plan_3y: 0.41454 }
+  Standard_E16pds_v6: { payg: 1.118, spot: 0.206606, reserved_1y: 0.659817, reserved_3y: 0.425, savings_plan_1y: 0.76024, savings_plan_3y: 0.52546 }
+  Standard_E16ps_v6: { payg: 0.882, spot: 0.162994, reserved_1y: 0.520091, reserved_3y: 0.335008, savings_plan_1y: 0.59976, savings_plan_3y: 0.41454 }
   Standard_E16s_v3: { payg: 1.216, spot: 0.224717, savings_plan_1y: 0.92416, savings_plan_3y: 0.6688 }
   Standard_E16s_v4: { payg: 1.216, spot: 0.224717, reserved_1y: 0.714954, reserved_3y: 0.45723, savings_plan_1y: 0.822259, savings_plan_3y: 0.575654 }
   Standard_E16s_v5: { payg: 1.216, spot: 0.224717, reserved_1y: 0.750228, reserved_3y: 0.480327, savings_plan_1y: 0.822259, savings_plan_3y: 0.575654 }
@@ -163,8 +163,8 @@ vm:
   Standard_E32ds_v4: { payg: 2.768, spot: 0.511526, reserved_1y: 1.627626, reserved_3y: 1.040753, savings_plan_1y: 1.89608, savings_plan_3y: 1.318122 }
   Standard_E32ds_v5: { payg: 2.768, spot: 0.511526, reserved_1y: 1.633105, reserved_3y: 1.051826, savings_plan_1y: 1.89608, savings_plan_3y: 1.318122 }
   Standard_E32ds_v6: { payg: 3.156, spot: 0.583229, reserved_1y: 1.956849, reserved_3y: 1.230898, savings_plan_1y: 2.14608, savings_plan_3y: 1.48332 }
-  Standard_E32pds_v6: { payg: 2.237, spot: 0.433978, reserved_1y: 1.319749, reserved_3y: 0.85, savings_plan_1y: 1.52116, savings_plan_3y: 1.05139 }
-  Standard_E32ps_v6: { payg: 1.763, spot: 0.342022, reserved_1y: 1.040297, reserved_3y: 0.670015, savings_plan_1y: 1.19884, savings_plan_3y: 0.82861 }
+  Standard_E32pds_v6: { payg: 2.237, spot: 0.413398, reserved_1y: 1.319749, reserved_3y: 0.85, savings_plan_1y: 1.52116, savings_plan_3y: 1.05139 }
+  Standard_E32ps_v6: { payg: 1.763, spot: 0.325802, reserved_1y: 1.040297, reserved_3y: 0.670015, savings_plan_1y: 1.19884, savings_plan_3y: 0.82861 }
   Standard_E32s_v3: { payg: 2.432, spot: 0.449434, savings_plan_1y: 1.84832, savings_plan_3y: 1.3376 }
   Standard_E32s_v4: { payg: 2.432, spot: 0.449434, reserved_1y: 1.430023, reserved_3y: 0.914422, savings_plan_1y: 1.644518, savings_plan_3y: 1.151309 }
   Standard_E32s_v5: { payg: 2.432, spot: 0.449434, reserved_1y: 1.500571, reserved_3y: 0.960654, savings_plan_1y: 1.644518, savings_plan_3y: 1.151309 }
@@ -177,8 +177,8 @@ vm:
   Standard_E48ds_v4: { payg: 4.152, spot: 0.76729, reserved_1y: 2.441324, reserved_3y: 1.561149, savings_plan_1y: 2.84412, savings_plan_3y: 1.977182 }
   Standard_E48ds_v5: { payg: 4.152, spot: 0.76729, reserved_1y: 2.449658, reserved_3y: 1.577778, savings_plan_1y: 2.84412, savings_plan_3y: 1.977182 }
   Standard_E48ds_v6: { payg: 4.734, spot: 0.874843, reserved_1y: 2.935274, reserved_3y: 1.846347, savings_plan_1y: 3.21912, savings_plan_3y: 2.22498 }
-  Standard_E48pds_v6: { payg: 3.355, spot: 0.65087, reserved_1y: 1.979566, reserved_3y: 1.274962, savings_plan_1y: 2.2814, savings_plan_3y: 1.57685 }
-  Standard_E48ps_v6: { payg: 2.645, spot: 0.51313, reserved_1y: 1.560388, reserved_3y: 1.005023, savings_plan_1y: 1.7986, savings_plan_3y: 1.24315 }
+  Standard_E48pds_v6: { payg: 3.355, spot: 0.620004, reserved_1y: 1.979566, reserved_3y: 1.274962, savings_plan_1y: 2.2814, savings_plan_3y: 1.57685 }
+  Standard_E48ps_v6: { payg: 2.645, spot: 0.488796, reserved_1y: 1.560388, reserved_3y: 1.005023, savings_plan_1y: 1.7986, savings_plan_3y: 1.24315 }
   Standard_E48s_v4: { payg: 3.648, spot: 0.67415, reserved_1y: 2.144977, reserved_3y: 1.371651, savings_plan_1y: 2.466778, savings_plan_3y: 1.726963 }
   Standard_E48s_v5: { payg: 3.648, spot: 0.67415, reserved_1y: 2.250799, reserved_3y: 1.440944, savings_plan_1y: 2.466778, savings_plan_3y: 1.726963 }
   Standard_E4a_v4: { payg: 0.304, spot: 0.056179, reserved_1y: 0.179338, reserved_3y: 0.115525, savings_plan_1y: 0.205565, savings_plan_3y: 0.143914 }
@@ -190,8 +190,8 @@ vm:
   Standard_E4ds_v4: { payg: 0.346, spot: 0.063941, reserved_1y: 0.203425, reserved_3y: 0.130099, savings_plan_1y: 0.23701, savings_plan_3y: 0.164765 }
   Standard_E4ds_v5: { payg: 0.346, spot: 0.063941, reserved_1y: 0.20411, reserved_3y: 0.131469, savings_plan_1y: 0.23701, savings_plan_3y: 0.164765 }
   Standard_E4ds_v6: { payg: 0.395, spot: 0.072996, reserved_1y: 0.244635, reserved_3y: 0.153881, savings_plan_1y: 0.2686, savings_plan_3y: 0.18565 }
-  Standard_E4pds_v6: { payg: 0.28, spot: 0.05432, reserved_1y: 0.164954, reserved_3y: 0.10624, savings_plan_1y: 0.1904, savings_plan_3y: 0.1316 }
-  Standard_E4ps_v6: { payg: 0.22, spot: 0.04268, reserved_1y: 0.130023, reserved_3y: 0.083752, savings_plan_1y: 0.1496, savings_plan_3y: 0.1034 }
+  Standard_E4pds_v6: { payg: 0.28, spot: 0.051744, reserved_1y: 0.164954, reserved_3y: 0.10624, savings_plan_1y: 0.1904, savings_plan_3y: 0.1316 }
+  Standard_E4ps_v6: { payg: 0.22, spot: 0.040656, reserved_1y: 0.130023, reserved_3y: 0.083752, savings_plan_1y: 0.1496, savings_plan_3y: 0.1034 }
   Standard_E4s_v4: { payg: 0.304, spot: 0.056179, reserved_1y: 0.178767, reserved_3y: 0.114307, savings_plan_1y: 0.205565, savings_plan_3y: 0.143914 }
   Standard_E4s_v5: { payg: 0.304, spot: 0.056179, reserved_1y: 0.187557, reserved_3y: 0.120091, savings_plan_1y: 0.205565, savings_plan_3y: 0.143914 }
   Standard_E64_v3: { payg: 4.378, spot: 0.809054, savings_plan_1y: 3.32728, savings_plan_3y: 2.4079 }
@@ -204,8 +204,8 @@ vm:
   Standard_E64ds_v4: { payg: 5.536, spot: 1.023053, reserved_1y: 3.255137, reserved_3y: 2.081545, savings_plan_1y: 3.79216, savings_plan_3y: 2.636243 }
   Standard_E64ds_v5: { payg: 5.536, spot: 1.023053, reserved_1y: 3.26621, reserved_3y: 2.103691, savings_plan_1y: 3.79216, savings_plan_3y: 2.636243 }
   Standard_E64ds_v6: { payg: 6.312, spot: 1.166458, reserved_1y: 3.913584, reserved_3y: 2.461796, savings_plan_1y: 4.29216, savings_plan_3y: 2.96664 }
-  Standard_E64pds_v6: { payg: 4.474, spot: 0.867956, reserved_1y: 2.639384, reserved_3y: 1.699962, savings_plan_1y: 3.04232, savings_plan_3y: 2.10278 }
-  Standard_E64ps_v6: { payg: 3.526, spot: 0.684044, reserved_1y: 2.080594, reserved_3y: 1.34003, savings_plan_1y: 2.39768, savings_plan_3y: 1.65722 }
+  Standard_E64pds_v6: { payg: 4.474, spot: 0.826795, reserved_1y: 2.639384, reserved_3y: 1.699962, savings_plan_1y: 3.04232, savings_plan_3y: 2.10278 }
+  Standard_E64ps_v6: { payg: 3.526, spot: 0.651605, reserved_1y: 2.080594, reserved_3y: 1.34003, savings_plan_1y: 2.39768, savings_plan_3y: 1.65722 }
   Standard_E64s_v3: { payg: 4.378, spot: 0.809054, savings_plan_1y: 3.32728, savings_plan_3y: 2.4079 }
   Standard_E64s_v4: { payg: 4.864, spot: 0.898867, reserved_1y: 2.860046, reserved_3y: 1.828881, savings_plan_1y: 3.289037, savings_plan_3y: 2.302618 }
   Standard_E64s_v5: { payg: 4.864, spot: 0.898867, reserved_1y: 3.001142, reserved_3y: 1.921271, savings_plan_1y: 3.289037, savings_plan_3y: 2.302618 }
@@ -221,8 +221,8 @@ vm:
   Standard_E8ds_v4: { payg: 0.692, spot: 0.127882, reserved_1y: 0.406849, reserved_3y: 0.260198, savings_plan_1y: 0.47402, savings_plan_3y: 0.32953 }
   Standard_E8ds_v5: { payg: 0.692, spot: 0.127882, reserved_1y: 0.408333, reserved_3y: 0.262976, savings_plan_1y: 0.47402, savings_plan_3y: 0.32953 }
   Standard_E8ds_v6: { payg: 0.789, spot: 0.145807, reserved_1y: 0.489155, reserved_3y: 0.307725, savings_plan_1y: 0.53652, savings_plan_3y: 0.37083 }
-  Standard_E8pds_v6: { payg: 0.559, spot: 0.108446, reserved_1y: 0.329909, reserved_3y: 0.212481, savings_plan_1y: 0.38012, savings_plan_3y: 0.26273 }
-  Standard_E8ps_v6: { payg: 0.441, spot: 0.085554, reserved_1y: 0.260046, reserved_3y: 0.167504, savings_plan_1y: 0.29988, savings_plan_3y: 0.20727 }
+  Standard_E8pds_v6: { payg: 0.559, spot: 0.103303, reserved_1y: 0.329909, reserved_3y: 0.212481, savings_plan_1y: 0.38012, savings_plan_3y: 0.26273 }
+  Standard_E8ps_v6: { payg: 0.441, spot: 0.081497, reserved_1y: 0.260046, reserved_3y: 0.167504, savings_plan_1y: 0.29988, savings_plan_3y: 0.20727 }
   Standard_E8s_v3: { payg: 0.608, spot: 0.112358, savings_plan_1y: 0.46208, savings_plan_3y: 0.3344 }
   Standard_E8s_v4: { payg: 0.608, spot: 0.112358, reserved_1y: 0.357534, reserved_3y: 0.228615, savings_plan_1y: 0.41113, savings_plan_3y: 0.287827 }
   Standard_E8s_v5: { payg: 0.608, spot: 0.112358, reserved_1y: 0.375114, reserved_3y: 0.240145, savings_plan_1y: 0.41113, savings_plan_3y: 0.287827 }
@@ -232,8 +232,8 @@ vm:
   Standard_E96as_v5: { payg: 10.992, spot: 1.215245, reserved_1y: 4.05742, reserved_3y: 2.597527, savings_plan_1y: 4.440115, savings_plan_3y: 3.118997 }
   Standard_E96ds_v5: { payg: 8.304, spot: 1.534579, reserved_1y: 4.899315, reserved_3y: 3.155518, savings_plan_1y: 5.68824, savings_plan_3y: 3.954365 }
   Standard_E96ds_v6: { payg: 9.468, spot: 1.749686, reserved_1y: 5.870434, reserved_3y: 3.692694, savings_plan_1y: 6.43824, savings_plan_3y: 4.44996 }
-  Standard_E96pds_v6: { payg: 6.71, spot: 1.30174, reserved_1y: 3.959132, reserved_3y: 2.549962, savings_plan_1y: 4.5628, savings_plan_3y: 3.1537 }
-  Standard_E96ps_v6: { payg: 5.29, spot: 1.02626, reserved_1y: 3.12089, reserved_3y: 2.010046, savings_plan_1y: 3.5972, savings_plan_3y: 2.4863 }
+  Standard_E96pds_v6: { payg: 6.71, spot: 1.240008, reserved_1y: 3.959132, reserved_3y: 2.549962, savings_plan_1y: 4.5628, savings_plan_3y: 3.1537 }
+  Standard_E96ps_v6: { payg: 5.29, spot: 0.977592, reserved_1y: 3.12089, reserved_3y: 2.010046, savings_plan_1y: 3.5972, savings_plan_3y: 2.4863 }
   Standard_E96s_v5: { payg: 7.296, spot: 1.348301, reserved_1y: 4.501598, reserved_3y: 2.881925, savings_plan_1y: 4.933555, savings_plan_3y: 3.453926 }
   Standard_EC16ads_v5: { payg: 1.184, spot: 0.218803, reserved_1y: 0.947146, reserved_3y: 0.710388, savings_plan_1y: 1.000598, savings_plan_3y: 0.785347 }
   Standard_EC16ads_v6: { payg: 1.544, spot: 0.285331, reserved_1y: 1.234817, reserved_3y: 0.926104, savings_plan_1y: 1.3124, savings_plan_3y: 1.0036 }
@@ -255,14 +255,14 @@ vm:
   Standard_L64s_v3: { payg: 6.656, spot: 1.230029, reserved_1y: 4.259817, reserved_3y: 2.79551, savings_plan_1y: 4.839578, savings_plan_3y: 3.387904 }
   Standard_L80s_v3: { payg: 8.32, spot: 1.537536, reserved_1y: 5.324772, reserved_3y: 3.494406, savings_plan_1y: 6.049472, savings_plan_3y: 4.23488 }
   Standard_L8s_v3: { payg: 0.832, spot: 0.153754, reserved_1y: 0.532534, reserved_3y: 0.349429, savings_plan_1y: 0.604947, savings_plan_3y: 0.423488 }
-  Standard_NC16as_T4_v3: { payg: 1.504, spot: 0.447891, reserved_1y: 0.958105, reserved_3y: 0.571918, savings_plan_1y: 1.10153, savings_plan_3y: 0.795766 }
+  Standard_NC16as_T4_v3: { payg: 1.504, spot: 0.440672, reserved_1y: 0.958105, reserved_3y: 0.571918, savings_plan_1y: 1.10153, savings_plan_3y: 0.795766 }
   Standard_NC24ads_A100_v4: { payg: 4.775, spot: 0.88242, reserved_1y: 3.121347, reserved_3y: 1.771956, savings_plan_1y: 3.97471, savings_plan_3y: 2.945698 }
   Standard_NC40ads_H100_v5: { payg: 9.074, spot: 1.676875, reserved_1y: 6.805479, reserved_3y: 4.990715, savings_plan_1y: 7.548661, savings_plan_3y: 5.597751 }
   Standard_NC48ads_A100_v4: { payg: 9.55, spot: 1.76484, reserved_1y: 6.242694, reserved_3y: 3.54395, savings_plan_1y: 7.94942, savings_plan_3y: 5.891395 }
-  Standard_NC4as_T4_v3: { payg: 0.658, spot: 0.195952, reserved_1y: 0.418721, reserved_3y: 0.249848, savings_plan_1y: 0.481919, savings_plan_3y: 0.348148 }
-  Standard_NC64as_T4_v3: { payg: 5.428, spot: 1.616458, reserved_1y: 3.457306, reserved_3y: 2.067199, savings_plan_1y: 3.975467, savings_plan_3y: 2.871955 }
+  Standard_NC4as_T4_v3: { payg: 0.658, spot: 0.192794, reserved_1y: 0.418721, reserved_3y: 0.249848, savings_plan_1y: 0.481919, savings_plan_3y: 0.348148 }
+  Standard_NC64as_T4_v3: { payg: 5.428, spot: 1.590404, reserved_1y: 3.457306, reserved_3y: 2.067199, savings_plan_1y: 3.975467, savings_plan_3y: 2.871955 }
   Standard_NC80adis_H100_v5: { payg: 18.148, spot: 3.35375, reserved_1y: 13.610959, reserved_3y: 9.981393, savings_plan_1y: 15.097321, savings_plan_3y: 11.195501 }
-  Standard_NC8as_T4_v3: { payg: 0.939, spot: 0.279634, reserved_1y: 0.598174, reserved_3y: 0.357192, savings_plan_1y: 0.687724, savings_plan_3y: 0.496825 }
+  Standard_NC8as_T4_v3: { payg: 0.939, spot: 0.275127, reserved_1y: 0.598174, reserved_3y: 0.357192, savings_plan_1y: 0.687724, savings_plan_3y: 0.496825 }
   Standard_NC96ads_A100_v4: { payg: 19.1, spot: 3.52968, reserved_1y: 12.485388, reserved_3y: 7.087861, savings_plan_1y: 15.89884, savings_plan_3y: 11.78279 }
   Standard_NV36adms_A10_v5: { payg: 5.876, spot: 1.085885, reserved_1y: 3.760616, reserved_3y: 2.585426, savings_plan_1y: 4.891182, savings_plan_3y: 3.624904 }
   Standard_NV36ads_A10_v5: { payg: 4.16, spot: 0.768768, reserved_1y: 2.662443, reserved_3y: 1.830403, savings_plan_1y: 3.462784, savings_plan_3y: 2.566304 }

@@ -4,7 +4,7 @@
 cloud: azure
 region: switzerlandnorth
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -264,10 +264,10 @@ vm:
   Standard_NC12s_v3: { payg: 8.411, spot: 1.554353, savings_plan_1y: 6.322549, savings_plan_3y: 4.871651 }
   Standard_NC24ads_A100_v4: { payg: 5.252, spot: 0.97057, reserved_1y: 3.433447, reserved_3y: 1.949163 }
   Standard_NC24s_v3: { payg: 16.821, spot: 3.108521, savings_plan_1y: 12.644346, savings_plan_3y: 9.742723 }
-  Standard_NC40ads_H100_v5: { payg: 9.981, spot: 2.325573, reserved_1y: 7.486073, reserved_3y: 5.489764, savings_plan_1y: 8.303194, savings_plan_3y: 6.157279 }
+  Standard_NC40ads_H100_v5: { payg: 9.981, spot: 2.093016, reserved_1y: 7.486073, reserved_3y: 5.489764, savings_plan_1y: 8.303194, savings_plan_3y: 6.157279 }
   Standard_NC48ads_A100_v4: { payg: 10.505, spot: 1.941324, reserved_1y: 6.867009, reserved_3y: 3.898326 }
   Standard_NC6s_v3: { payg: 4.205, spot: 0.777084, savings_plan_1y: 3.160899, savings_plan_3y: 2.435536 }
-  Standard_NC80adis_H100_v5: { payg: 19.963, spot: 4.651379, reserved_1y: 14.972146, reserved_3y: 10.979528, savings_plan_1y: 16.60722, savings_plan_3y: 12.315175 }
+  Standard_NC80adis_H100_v5: { payg: 19.963, spot: 4.188237, reserved_1y: 14.972146, reserved_3y: 10.979528, savings_plan_1y: 16.60722, savings_plan_3y: 12.315175 }
   Standard_NC96ads_A100_v4: { payg: 21.01, spot: 3.882648, reserved_1y: 13.733904, reserved_3y: 7.796651 }
   Standard_ND96isr_H100_v5: { payg: 140.598, spot: 25.98251, reserved_1y: 89.98242, reserved_3y: 61.722336 }
   Standard_NV36adms_A10_v5: { payg: 6.464, spot: 1.194547, reserved_1y: 4.136758, reserved_3y: 2.843988, savings_plan_1y: 5.380634, savings_plan_3y: 3.987642 }

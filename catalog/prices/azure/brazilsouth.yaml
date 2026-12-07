@@ -4,7 +4,7 @@
 cloud: azure
 region: brazilsouth
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -240,26 +240,26 @@ vm:
   Standard_EC8ads_v6: { payg: 1.024, spot: 0.189235, reserved_1y: 0.819406, reserved_3y: 0.614574, savings_plan_1y: 0.8704, savings_plan_3y: 0.6656 }
   Standard_EC96ads_v6: { payg: 12.292, spot: 2.271562, reserved_1y: 9.833447, reserved_3y: 7.375114, savings_plan_1y: 10.4482, savings_plan_3y: 7.9898 }
   Standard_L16as_v3: { payg: 1.992, spot: 0.368122, reserved_1y: 1.274886, reserved_3y: 0.836644, savings_plan_1y: 1.460136, savings_plan_3y: 1.004765 }
-  Standard_L16s_v3: { payg: 2.224, spot: 0.410995, reserved_1y: 1.423402, reserved_3y: 0.934094, savings_plan_1y: 1.630192, savings_plan_3y: 1.121786 }
+  Standard_L16s_v3: { payg: 2.224, spot: 0.423672, reserved_1y: 1.423402, reserved_3y: 0.934094, savings_plan_1y: 1.630192, savings_plan_3y: 1.121786 }
   Standard_L32as_v3: { payg: 3.984, spot: 0.736243, reserved_1y: 2.549772, reserved_3y: 1.673288, savings_plan_1y: 2.920272, savings_plan_3y: 2.00953 }
-  Standard_L32s_v3: { payg: 4.448, spot: 0.82199, reserved_1y: 2.846689, reserved_3y: 1.868151, savings_plan_1y: 3.260384, savings_plan_3y: 2.243571 }
+  Standard_L32s_v3: { payg: 4.448, spot: 0.847344, reserved_1y: 2.846689, reserved_3y: 1.868151, savings_plan_1y: 3.260384, savings_plan_3y: 2.243571 }
   Standard_L48as_v3: { payg: 5.976, spot: 1.104365, reserved_1y: 3.824658, reserved_3y: 2.509932, savings_plan_1y: 4.380408, savings_plan_3y: 3.014294 }
-  Standard_L48s_v3: { payg: 6.672, spot: 1.232986, reserved_1y: 4.270091, reserved_3y: 2.802245, savings_plan_1y: 4.890576, savings_plan_3y: 3.365357 }
+  Standard_L48s_v3: { payg: 6.672, spot: 1.271016, reserved_1y: 4.270091, reserved_3y: 2.802245, savings_plan_1y: 4.890576, savings_plan_3y: 3.365357 }
   Standard_L64as_v3: { payg: 7.968, spot: 1.472486, reserved_1y: 5.099543, reserved_3y: 3.346575, savings_plan_1y: 5.840544, savings_plan_3y: 4.019059 }
-  Standard_L64s_v3: { payg: 8.896, spot: 1.643981, reserved_1y: 5.693493, reserved_3y: 3.736301, savings_plan_1y: 6.520768, savings_plan_3y: 4.487142 }
+  Standard_L64s_v3: { payg: 8.896, spot: 1.694688, reserved_1y: 5.693493, reserved_3y: 3.736301, savings_plan_1y: 6.520768, savings_plan_3y: 4.487142 }
   Standard_L80as_v3: { payg: 9.96, spot: 1.840608, reserved_1y: 6.374429, reserved_3y: 4.183181, savings_plan_1y: 7.30068, savings_plan_3y: 5.023824 }
-  Standard_L80s_v3: { payg: 11.12, spot: 2.054976, reserved_1y: 7.116781, reserved_3y: 4.670396, savings_plan_1y: 8.15096, savings_plan_3y: 5.608928 }
+  Standard_L80s_v3: { payg: 11.12, spot: 2.11836, reserved_1y: 7.116781, reserved_3y: 4.670396, savings_plan_1y: 8.15096, savings_plan_3y: 5.608928 }
   Standard_L8as_v3: { payg: 0.996, spot: 0.184061, reserved_1y: 0.637443, reserved_3y: 0.418303, savings_plan_1y: 0.730068, savings_plan_3y: 0.502382 }
-  Standard_L8s_v3: { payg: 1.112, spot: 0.205498, reserved_1y: 0.711644, reserved_3y: 0.467047, savings_plan_1y: 0.815096, savings_plan_3y: 0.560893 }
+  Standard_L8s_v3: { payg: 1.112, spot: 0.211836, reserved_1y: 0.711644, reserved_3y: 0.467047, savings_plan_1y: 0.815096, savings_plan_3y: 0.560893 }
   Standard_NC12s_v3: { payg: 12.24, spot: 2.261952 }
-  Standard_NC16as_T4_v3: { payg: 2.046, spot: 0.67027, reserved_1y: 1.207078, reserved_3y: 0.777435 }
+  Standard_NC16as_T4_v3: { payg: 2.046, spot: 0.603365, reserved_1y: 1.207078, reserved_3y: 0.777435 }
   Standard_NC24ads_A100_v4: { payg: 7.346, spot: 1.357541, reserved_1y: 4.802055, reserved_3y: 2.726104 }
   Standard_NC24s_v3: { payg: 24.48, spot: 4.523904 }
   Standard_NC48ads_A100_v4: { payg: 14.692, spot: 2.715082, reserved_1y: 9.60411, reserved_3y: 5.452207 }
-  Standard_NC4as_T4_v3: { payg: 0.894, spot: 0.292874, reserved_1y: 0.527626, reserved_3y: 0.339802 }
-  Standard_NC64as_T4_v3: { payg: 7.383, spot: 2.418671, reserved_1y: 4.355708, reserved_3y: 2.805365 }
+  Standard_NC4as_T4_v3: { payg: 0.894, spot: 0.263641, reserved_1y: 0.527626, reserved_3y: 0.339802 }
+  Standard_NC64as_T4_v3: { payg: 7.383, spot: 2.177247, reserved_1y: 4.355708, reserved_3y: 2.805365 }
   Standard_NC6s_v3: { payg: 6.12, spot: 1.130976 }
-  Standard_NC8as_T4_v3: { payg: 1.277, spot: 0.418345, reserved_1y: 0.753539, reserved_3y: 0.48535 }
+  Standard_NC8as_T4_v3: { payg: 1.277, spot: 0.376587, reserved_1y: 0.753539, reserved_3y: 0.48535 }
   Standard_NC96ads_A100_v4: { payg: 29.384, spot: 5.430163, reserved_1y: 19.208333, reserved_3y: 10.904414 }
   Standard_NV36adms_A10_v5: { payg: 9.04, spot: 1.670592, reserved_1y: 5.785616, reserved_3y: 3.977588, savings_plan_1y: 7.524896, savings_plan_3y: 5.576776 }
   Standard_NV36ads_A10_v5: { payg: 6.4, spot: 1.18272, reserved_1y: 4.096005, reserved_3y: 2.815982, savings_plan_1y: 5.32736, savings_plan_3y: 3.94816 }

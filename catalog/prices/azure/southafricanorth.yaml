@@ -4,7 +4,7 @@
 cloud: azure
 region: southafricanorth
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -252,6 +252,6 @@ vm:
   Standard_L8as_v3: { payg: 0.82, spot: 0.151536, reserved_1y: 0.524772, reserved_3y: 0.344406, savings_plan_1y: 0.601798, savings_plan_3y: 0.419102 }
   Standard_L8s_v3: { payg: 0.916, spot: 0.169277, reserved_1y: 0.586187, reserved_3y: 0.384703, savings_plan_1y: 0.672252, savings_plan_3y: 0.468168 }
   Standard_ND96isr_H100_v5: { payg: 168.672, spot: 31.170586, reserved_1y: 107.950114, reserved_3y: 74.046994 }
-  Standard_NV36adms_A10_v5: { payg: 6.599, spot: 1.280206, reserved_1y: 4.223516, reserved_3y: 2.903653, savings_plan_1y: 5.493008, savings_plan_3y: 4.070923 }
-  Standard_NV36ads_A10_v5: { payg: 4.672, spot: 0.906368, reserved_1y: 2.990068, reserved_3y: 2.05567, savings_plan_1y: 3.888973, savings_plan_3y: 2.882157 }
-  Standard_NV72ads_A10_v5: { payg: 9.519, spot: 1.846686, reserved_1y: 6.092237, reserved_3y: 4.188432, savings_plan_1y: 7.923616, savings_plan_3y: 5.872271 }
+  Standard_NV36adms_A10_v5: { payg: 6.599, spot: 1.219495, reserved_1y: 4.223516, reserved_3y: 2.903653, savings_plan_1y: 5.493008, savings_plan_3y: 4.070923 }
+  Standard_NV36ads_A10_v5: { payg: 4.672, spot: 0.863386, reserved_1y: 2.990068, reserved_3y: 2.05567, savings_plan_1y: 3.888973, savings_plan_3y: 2.882157 }
+  Standard_NV72ads_A10_v5: { payg: 9.519, spot: 1.759111, reserved_1y: 6.092237, reserved_3y: 4.188432, savings_plan_1y: 7.923616, savings_plan_3y: 5.872271 }

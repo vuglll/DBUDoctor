@@ -4,7 +4,7 @@
 cloud: azure
 region: koreacentral
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -255,12 +255,12 @@ vm:
   Standard_NC16as_T4_v3: { payg: 1.481, spot: 0.420012, reserved_1y: 0.869406, reserved_3y: 0.556849, savings_plan_1y: 0.999971, savings_plan_3y: 0.695181 }
   Standard_NC24ads_A100_v4: { payg: 4.959, spot: 0.916423, reserved_1y: 3.241438, reserved_3y: 1.840107 }
   Standard_NC24s_v3: { payg: 16.936, spot: 3.129773, savings_plan_1y: 12.730791, savings_plan_3y: 9.411335 }
-  Standard_NC40ads_H100_v5: { payg: 9.423, spot: 2.250212, reserved_1y: 7.067237, reserved_3y: 5.182648, savings_plan_1y: 7.838994, savings_plan_3y: 5.813049 }
+  Standard_NC40ads_H100_v5: { payg: 9.423, spot: 2.025945, reserved_1y: 7.067237, reserved_3y: 5.182648, savings_plan_1y: 7.838994, savings_plan_3y: 5.813049 }
   Standard_NC48ads_A100_v4: { payg: 9.917, spot: 1.832662, reserved_1y: 6.482763, reserved_3y: 3.680251 }
   Standard_NC4as_T4_v3: { payg: 0.647, spot: 0.183489, reserved_1y: 0.379795, reserved_3y: 0.243265, savings_plan_1y: 0.436854, savings_plan_3y: 0.303702 }
   Standard_NC64as_T4_v3: { payg: 5.353, spot: 1.518111, reserved_1y: 3.142352, reserved_3y: 2.012785, savings_plan_1y: 3.614346, savings_plan_3y: 2.512698 }
   Standard_NC6s_v3: { payg: 4.234, spot: 0.782443, savings_plan_1y: 3.182698, savings_plan_3y: 2.352834 }
-  Standard_NC80adis_H100_v5: { payg: 18.846, spot: 4.500425, reserved_1y: 14.134475, reserved_3y: 10.365297, savings_plan_1y: 15.677987, savings_plan_3y: 11.626097 }
+  Standard_NC80adis_H100_v5: { payg: 18.846, spot: 4.05189, reserved_1y: 14.134475, reserved_3y: 10.365297, savings_plan_1y: 15.677987, savings_plan_3y: 11.626097 }
   Standard_NC8as_T4_v3: { payg: 0.925, spot: 0.26233, reserved_1y: 0.543037, reserved_3y: 0.347793, savings_plan_1y: 0.62456, savings_plan_3y: 0.434195 }
   Standard_NC96ads_A100_v4: { payg: 19.834, spot: 3.665323, reserved_1y: 12.965639, reserved_3y: 7.360464 }
   Standard_ND96isr_H100_v5: { payg: 132.732, spot: 24.528874, reserved_1y: 84.948516, reserved_3y: 58.26933 }

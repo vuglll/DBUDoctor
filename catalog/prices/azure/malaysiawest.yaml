@@ -4,7 +4,7 @@
 cloud: azure
 region: malaysiawest
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_SERVERLESS_COMPUTE: 0.98
@@ -191,10 +191,10 @@ vm:
   Standard_L8as_v3: { payg: 0.658, spot: 0.121598, reserved_1y: 0.38847, reserved_3y: 0.25019, savings_plan_1y: 0.44086, savings_plan_3y: 0.2961 }
   Standard_L8s_v3: { payg: 0.752, spot: 0.13897, reserved_1y: 0.481507, reserved_3y: 0.31602, savings_plan_1y: 0.55287, savings_plan_3y: 0.380738 }
   Standard_NC16as_T4_v3: { payg: 1.444, spot: 0.409518, reserved_1y: 0.852055, reserved_3y: 0.548782, savings_plan_1y: 0.976433, savings_plan_3y: 0.764165 }
-  Standard_NC40ads_H100_v5: { payg: 8.167, spot: 2.20754, reserved_1y: 6.125, reserved_3y: 4.491629, savings_plan_1y: 6.794127, savings_plan_3y: 5.038222 }
+  Standard_NC40ads_H100_v5: { payg: 8.167, spot: 1.987031, reserved_1y: 6.125, reserved_3y: 4.491629, savings_plan_1y: 6.794127, savings_plan_3y: 5.038222 }
   Standard_NC4as_T4_v3: { payg: 0.631, spot: 0.178952, reserved_1y: 0.372374, reserved_3y: 0.23984, savings_plan_1y: 0.426682, savings_plan_3y: 0.333925 }
   Standard_NC64as_T4_v3: { payg: 5.211, spot: 1.47784, reserved_1y: 3.074543, reserved_3y: 1.980251, savings_plan_1y: 3.523678, savings_plan_3y: 2.757661 }
-  Standard_NC80adis_H100_v5: { payg: 16.333, spot: 4.41481, reserved_1y: 12.249886, reserved_3y: 8.983257, savings_plan_1y: 13.587423, savings_plan_3y: 10.075828 }
+  Standard_NC80adis_H100_v5: { payg: 16.333, spot: 3.973819, reserved_1y: 12.249886, reserved_3y: 8.983257, savings_plan_1y: 13.587423, savings_plan_3y: 10.075828 }
   Standard_NC8as_T4_v3: { payg: 0.902, spot: 0.255807, reserved_1y: 0.531963, reserved_3y: 0.342618, savings_plan_1y: 0.609932, savings_plan_3y: 0.477338 }
   Standard_NV36adms_A10_v5: { payg: 5.288, spot: 0.977222, reserved_1y: 3.384589, reserved_3y: 2.326903, savings_plan_1y: 4.401731, savings_plan_3y: 3.262167 }
   Standard_NV36ads_A10_v5: { payg: 3.744, spot: 0.691891, reserved_1y: 2.396119, reserved_3y: 1.647374, savings_plan_1y: 3.116506, savings_plan_3y: 2.309674 }

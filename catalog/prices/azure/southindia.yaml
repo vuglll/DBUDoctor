@@ -4,7 +4,7 @@
 cloud: azure
 region: southindia
 currency: USD
-as_of: 2026-11-10
+as_of: 2026-12-07
 source: https://prices.azure.com/api/retail/prices
 dbu:
   PREMIUM_ALL_PURPOSE_COMPUTE: 0.55
@@ -245,7 +245,7 @@ vm:
   Standard_L80s_v3: { payg: 9.842, spot: 1.818802, reserved_1y: 6.298744, reserved_3y: 4.133562, savings_plan_1y: 7.269301, savings_plan_3y: 5.035167 }
   Standard_L8as_v3: { payg: 0.88, spot: 0.162624, reserved_1y: 0.563128, reserved_3y: 0.369521, savings_plan_1y: 0.649968, savings_plan_3y: 0.450208 }
   Standard_L8s_v3: { payg: 0.984, spot: 0.181843, reserved_1y: 0.629909, reserved_3y: 0.413356, savings_plan_1y: 0.726782, savings_plan_3y: 0.503414 }
-  Standard_NC16as_T4_v3: { payg: 1.697, spot: 0.555937, reserved_1y: 1.001256, reserved_3y: 0.644863, savings_plan_1y: 1.281914, savings_plan_3y: 0.938271 }
-  Standard_NC4as_T4_v3: { payg: 0.742, spot: 0.243079, reserved_1y: 0.437557, reserved_3y: 0.281849, savings_plan_1y: 0.560507, savings_plan_3y: 0.410252 }
-  Standard_NC64as_T4_v3: { payg: 6.123, spot: 2.005895, reserved_1y: 3.612785, reserved_3y: 2.326865, savings_plan_1y: 4.625314, savings_plan_3y: 3.385407 }
-  Standard_NC8as_T4_v3: { payg: 1.059, spot: 0.346928, reserved_1y: 0.625, reserved_3y: 0.402588, savings_plan_1y: 0.799969, savings_plan_3y: 0.585521 }
+  Standard_NC16as_T4_v3: { payg: 1.697, spot: 0.500445, reserved_1y: 1.001256, reserved_3y: 0.644863, savings_plan_1y: 1.281914, savings_plan_3y: 0.938271 }
+  Standard_NC4as_T4_v3: { payg: 0.742, spot: 0.218816, reserved_1y: 0.437557, reserved_3y: 0.281849, savings_plan_1y: 0.560507, savings_plan_3y: 0.410252 }
+  Standard_NC64as_T4_v3: { payg: 6.123, spot: 1.805673, reserved_1y: 3.612785, reserved_3y: 2.326865, savings_plan_1y: 4.625314, savings_plan_3y: 3.385407 }
+  Standard_NC8as_T4_v3: { payg: 1.059, spot: 0.312299, reserved_1y: 0.625, reserved_3y: 0.402588, savings_plan_1y: 0.799969, savings_plan_3y: 0.585521 }
